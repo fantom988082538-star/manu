@@ -1,0 +1,19 @@
+node_modules/
+# секреты и данные — НИКОГДА не заливать в GitHub
+.env
+.env.*
+!.env.example
+data/database.sqlite
+data/database.sqlite-*
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+uploads/listings/*
+uploads/receipts/*
+!uploads/listings/.gitkeep
+!uploads/receipts/.gitkeep
+*.log
+*.bak
+backups/
+manushop-backups/
